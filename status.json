@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-12T13:14:37Z",
+  "updated": "2026-12-13T11:05:53Z",
   "results": [
+    {
+      "time": "2026-12-13T11:05:53Z",
+      "status": "unknown",
+      "exit_code": "0",
+      "last_lines": [
+        "✅ Turnstile 通过（A 第 1 次）",
+        "🖱️ 敲击回车提交表单...",
+        "⏳ 等待登录跳转...",
+        "✅ 登录成功！(URL: https://dashboard.katabump.com/dashboard, Title: Dashboard | KataBump)",
+        "",
+        "#########################",
+        "  开始自动续期流程",
+        "#########################",
+        "",
+        "🖥️  正在进入服务器续期页...",
+        "❌ 未找到 /servers/edit?id= 链接",
+        "",
+        "#########################",
+        "  全部账号处理完毕: 1/1 成功",
+        "#########################"
+      ]
+    },
     {
       "time": "2026-12-12T13:14:37Z",
       "status": "too_early",
@@ -632,28 +654,6 @@
         "",
         "📋 检查续期结果...",
         "📩 页面提示: You can't renew your server yet. You will be able to as of 16 November (in 2 day(s)).",
-        "ℹ️ 未配置 TG_BOT_TOKEN 或 TG_CHAT_ID，跳过 Telegram 推送。",
-        "",
-        "#########################",
-        "  全部账号处理完毕: 1/1 成功",
-        "#########################"
-      ]
-    },
-    {
-      "time": "2026-11-13T04:30:33Z",
-      "status": "too_early",
-      "exit_code": "0",
-      "last_lines": [
-        "🖱️ 已点击 Renew 按钮，等待模态框弹出...",
-        "✅ Renew 模态框已弹出",
-        "🖱️  点击第一次 Renew 按钮...",
-        "",
-        "🔄 检查是否有二次确认弹窗...",
-        "ℹ️ 无二次确认弹窗，继续等待...",
-        "⏳ 等待 30 秒（被动 ALTCHA 自动验证中）...",
-        "",
-        "📋 检查续期结果...",
-        "📩 页面提示: You can't renew your server yet. You will be able to as of 16 November (in 3 day(s)).",
         "ℹ️ 未配置 TG_BOT_TOKEN 或 TG_CHAT_ID，跳过 Telegram 推送。",
         "",
         "#########################",
