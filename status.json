@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-18T03:31:25Z",
+  "updated": "2026-12-19T03:28:45Z",
   "results": [
+    {
+      "time": "2026-12-19T03:28:45Z",
+      "status": "failed",
+      "exit_code": "1",
+      "last_lines": [
+        "⚠️ [B] 未定位到 Turnstile iframe，稍等重试...",
+        "⚠️ [B] 未定位到 Turnstile iframe，稍等重试...",
+        "⚠️ [B] 未定位到 Turnstile iframe，稍等重试...",
+        "⚠️ [B] 未定位到 Turnstile iframe，稍等重试...",
+        "🖱️ [C] 第 1/3 切入 iframe 尝试...",
+        "  ⚠️ [C] 未找到 Turnstile iframe",
+        "",
+        "❌ 账号 jjjhnhhyh@gmail.com 处理异常: HTTPConnectionPool(host='localhost', port=53399): Max retries exceeded with url: /session/b1378dc58612b574782c92ef65403264/frame (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=53399): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+        "ℹ️ 未配置 TG_BOT_TOKEN 或 TG_CHAT_ID，跳过 Telegram 推送。",
+        "❌ 账号 jjjhnhhyh@gmail.com 所有节点尝试均失败",
+        "ℹ️ 未配置 TG_BOT_TOKEN 或 TG_CHAT_ID，跳过 Telegram 推送。",
+        "",
+        "#########################",
+        "  全部账号处理完毕: 0/1 成功",
+        "#########################"
+      ]
+    },
     {
       "time": "2026-12-18T03:31:25Z",
       "status": "unknown",
@@ -632,28 +654,6 @@
         "",
         "📋 检查续期结果...",
         "📩 页面提示: Your service has been renewed.",
-        "ℹ️ 未配置 TG_BOT_TOKEN 或 TG_CHAT_ID，跳过 Telegram 推送。",
-        "",
-        "#########################",
-        "  全部账号处理完毕: 1/1 成功",
-        "#########################"
-      ]
-    },
-    {
-      "time": "2026-11-19T05:24:48Z",
-      "status": "too_early",
-      "exit_code": "0",
-      "last_lines": [
-        "🖱️ 已点击 Renew 按钮，等待模态框弹出...",
-        "✅ Renew 模态框已弹出",
-        "🖱️  点击第一次 Renew 按钮...",
-        "",
-        "🔄 检查是否有二次确认弹窗...",
-        "ℹ️ 无二次确认弹窗，继续等待...",
-        "⏳ 等待 30 秒（被动 ALTCHA 自动验证中）...",
-        "",
-        "📋 检查续期结果...",
-        "📩 页面提示: You can't renew your server yet. You will be able to as of 20 November (in 1 day(s)).",
         "ℹ️ 未配置 TG_BOT_TOKEN 或 TG_CHAT_ID，跳过 Telegram 推送。",
         "",
         "#########################",
